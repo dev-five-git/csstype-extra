@@ -425,6 +425,7 @@ export interface StandardLonghandProperties {
   textAlignLast?: Property.TextAlignLast | undefined
   textAnchor?: Property.TextAnchor | undefined
   textAutospace?: Property.TextAutospace | undefined
+  textAutospaceSize?: Property.TextAutospaceSize | undefined
   textBox?: Property.TextBox | undefined
   textBoxEdge?: Property.TextBoxEdge | undefined
   textBoxTrim?: Property.TextBoxTrim | undefined
@@ -434,6 +435,7 @@ export interface StandardLonghandProperties {
   textDecorationLine?: Property.TextDecorationLine | undefined
   textDecorationSkip?: Property.TextDecorationSkip | undefined
   textDecorationSkipInk?: Property.TextDecorationSkipInk | undefined
+  textDecorationSkipSpaces?: Property.TextDecorationSkipSpaces | undefined
   textDecorationStyle?: Property.TextDecorationStyle | undefined
   textDecorationThickness?: Property.TextDecorationThickness | undefined
   textEmphasisColor?: Property.TextEmphasisColor | undefined
@@ -2450,6 +2452,7 @@ export namespace Property {
     | (string & {})
   export type TextAnchor = 'start' | 'middle' | 'end' | Globals | (string & {})
   export type TextAutospace = 'normal' | 'auto' | Globals | (string & {})
+  export type TextAutospaceSize = number | Globals | (string & {})
   export type TextBox =
     | 'normal'
     | Property.TextBoxTrim
@@ -2501,6 +2504,13 @@ export namespace Property {
     | 'auto'
     | 'all'
     | 'none'
+    | Globals
+    | (string & {})
+  export type TextDecorationSkipSpaces =
+    | 'none'
+    | 'all'
+    | 'start'
+    | 'end'
     | Globals
     | (string & {})
   export type TextDecorationStyle =
