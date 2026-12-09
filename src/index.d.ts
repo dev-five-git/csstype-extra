@@ -491,6 +491,7 @@ export interface StandardLonghandProperties {
   viewTimelineInset?: Property.ViewTimelineInset | undefined
   viewTimelineName?: Property.ViewTimelineName | undefined
   viewTransitionClass?: Property.ViewTransitionClass | undefined
+  viewTransitionGroup?: Property.ViewTransitionGroup | undefined
   viewTransitionName?: Property.ViewTransitionName | undefined
   viewTransitionScope?: Property.ViewTransitionScope | undefined
   visibility?: Property.Visibility | undefined
@@ -2782,6 +2783,12 @@ export namespace Property {
     | (string & {})
   export type ViewTimelineName = 'none' | Globals | (string & {})
   export type ViewTransitionClass = 'none' | Globals | (string & {})
+  export type ViewTransitionGroup =
+    | 'normal'
+    | 'contain'
+    | 'nearest'
+    | Globals
+    | (string & {})
   export type ViewTransitionName =
     | 'none'
     | 'match-element'
