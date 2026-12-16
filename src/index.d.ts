@@ -2267,6 +2267,8 @@ export namespace Property {
     | 'none'
     | 'before'
     | 'after'
+    | 'links'
+    | 'tabs'
     | Globals
     | (string & {})
   export type ScrollPaddingBlockEnd =
